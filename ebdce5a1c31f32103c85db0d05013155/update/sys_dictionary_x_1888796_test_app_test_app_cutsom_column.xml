@@ -5,10 +5,10 @@
         <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation/>
-        <choice>0</choice>
+        <choice/>
         <choice_field/>
         <choice_table/>
-        <column_label>Cutsom column</column_label>
+        <column_label>Cutsom Field</column_label>
         <comments/>
         <create_roles/>
         <default_value/>
@@ -47,14 +47,13 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-02-26 07:12:34</sys_created_on>
-        <sys_id>76ca39edc35f32103c85db0d05013134</sys_id>
-        <sys_name>Cutsom column</sys_name>
+        <sys_name>Cutsom Field</sys_name>
         <sys_package display_value="Test App" source="x_1888796_test_app">ebdce5a1c31f32103c85db0d05013155</sys_package>
         <sys_policy/>
         <sys_scope display_value="Test App">ebdce5a1c31f32103c85db0d05013155</sys_scope>
         <sys_update_name>sys_dictionary_x_1888796_test_app_test_app_cutsom_column</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-02-26 07:12:34</sys_updated_on>
+        <sys_updated_on>2026-02-26 07:32:45</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

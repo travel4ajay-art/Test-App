@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="241e6d25c31f32103c85db0d050131c6" extends="task" label="Test App" max_length="40" name="x_1888796_test_app_test_app" type="collection">
+        <element label="custome" max_length="40" name="custome" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Cutsom Field" max_length="40" name="cutsom_column" type="string"/>
+    </element>
+</database>

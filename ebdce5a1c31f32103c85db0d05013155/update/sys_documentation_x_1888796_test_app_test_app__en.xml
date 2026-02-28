@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Test App" language="en" table="x_1888796_test_app_test_app">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Test App</label>
+            <language>en</language>
+            <name>x_1888796_test_app_test_app</name>
+            <plural>Test Apps</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 06:17:00</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Test App</sys_name>
+            <sys_package display_value="Test App" source="x_1888796_test_app">ebdce5a1c31f32103c85db0d05013155</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Test App">ebdce5a1c31f32103c85db0d05013155</sys_scope>
+            <sys_update_name>sys_documentation_x_1888796_test_app_test_app__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 06:17:00</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

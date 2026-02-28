@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="33f8fde9c35f32103c85db0d05013132" sys_domain="global" table="x_1888796_test_app_test_app" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 07:04:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8809fde9c35f32103c85db0d05013138</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1888796_test_app_test_app" name="x_1888796_test_app_test_app" sys_domain="global" view="Default view">33f8fde9c35f32103c85db0d05013132</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1888796_test_app_test_app" sys_domain="global" view="Default view">c11e6d25c31f32103c85db0d050131ac</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 07:04:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 07:04:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c009fde9c35f32103c85db0d0501313a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1888796_test_app_test_app" name="x_1888796_test_app_test_app" sys_domain="global" view="Default view">33f8fde9c35f32103c85db0d05013132</sys_ui_form>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1888796_test_app_test_app" sys_domain="global" view="Default view">7bf8fde9c35f32103c85db0d05013130</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 07:04:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1888796_test_app_test_app</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 07:04:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>33f8fde9c35f32103c85db0d05013132</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1888796_test_app_test_app</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Test App" source="x_1888796_test_app">ebdce5a1c31f32103c85db0d05013155</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Test App">ebdce5a1c31f32103c85db0d05013155</sys_scope>
+            <sys_update_name>sys_ui_form_sections_33f8fde9c35f32103c85db0d05013132</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 07:04:44</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>
